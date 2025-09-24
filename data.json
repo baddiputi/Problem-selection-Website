@@ -1,0 +1,68 @@
+{
+  "problemStatements": [
+    {
+      "id": "ps1",
+      "title": "Smart City Traffic Management",
+      "description": "Develop an AI-powered system to optimize traffic flow in urban areas using real-time data.",
+      "maxSelections": 3
+    },
+    {
+      "id": "ps2",
+      "title": "Healthcare Data Analytics",
+      "description": "Create a platform for analyzing patient data to predict health risks and improve outcomes.",
+      "maxSelections": 3
+    },
+    {
+      "id": "ps3",
+      "title": "Sustainable Energy Monitor",
+      "description": "Build a system to monitor and optimize renewable energy consumption in residential areas.",
+      "maxSelections": 3
+    },
+    {
+      "id": "ps4",
+      "title": "Financial Fraud Detection",
+      "description": "Develop machine learning models to detect fraudulent transactions in real-time.",
+      "maxSelections": 3
+    },
+    {
+      "id": "ps5",
+      "title": "Agricultural IoT Solutions",
+      "description": "Create IoT-based solutions for precision agriculture and crop monitoring.",
+      "maxSelections": 3
+    },
+    {
+      "id": "ps6",
+      "title": "Educational AR/VR Platform",
+      "description": "Build an immersive learning platform using augmented and virtual reality technologies.",
+      "maxSelections": 3
+    }
+  ],
+  "registrations": [
+    {
+      "teamNumber": "7",
+      "teamName": "vhxjjh",
+      "teamLeader": "jbbb",
+      "problemStatementId": "ps1",
+      "problemStatement": {
+        "id": "ps1",
+        "title": "Smart City Traffic Management",
+        "description": "Develop an AI-powered system to optimize traffic flow in urban areas using real-time data.",
+        "maxSelections": 3
+      },
+      "registrationDateTime": "2025-09-24T16:29:50.910Z"
+    },
+    {
+      "teamNumber": "1",
+      "teamName": "dsdfbnm",
+      "teamLeader": "Lucky",
+      "problemStatementId": "ps2",
+      "problemStatement": {
+        "id": "ps2",
+        "title": "Healthcare Data Analytics",
+        "description": "Create a platform for analyzing patient data to predict health risks and improve outcomes.",
+        "maxSelections": 3
+      },
+      "registrationDateTime": "2025-09-24T19:11:53.440Z"
+    }
+  ]
+}
